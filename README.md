@@ -1,6 +1,12 @@
-# StellarPick
+<div align="center">
 
-星澜优选：基于 OWASP Juice Shop 的本地仿真靶场，仅监听 `127.0.0.1:8081`，不使用 Docker。
+# StellarPick · 星澜优选
+
+**基于 OWASP Juice Shop 的本地仿真渗透测试靶场（无 Docker · 仅监听 `127.0.0.1:8081`）**
+
+**简体中文** &nbsp;·&nbsp; [English](./README.en.md)
+
+</div>
 
 ## 功能要点
 
